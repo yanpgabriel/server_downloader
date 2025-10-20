@@ -1,0 +1,22 @@
+{
+  "name": "server_downloader",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "teste": "bun src/teste.ts",
+    "dev": "bun src/index.ts",
+    "vanilla": "bun src/vanilla/ServerVanilla.ts",
+    "paper": "bun src/paper/ServerPaper.ts",
+    "build": "tsc",
+    "build:linux": "bun build ./src/index.ts --compile --target=bun-linux-arm64 --outfile server_downloader",
+    "build:windows": "bun build ./src/index.ts --compile --target=bun-windows-x64 --outfile server_downloader"
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.5.3"
+  },
+  "private": true
+}
